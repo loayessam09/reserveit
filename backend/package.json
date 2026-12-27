@@ -1,0 +1,22 @@
+{
+  "name": "reserveit-backend",
+  "version": "1.0.0",
+  "description": "ReserveIt restaurant reservation system: Express REST API with MongoDB and Mongoose",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node seed.js",
+    "smoke": "node smoke-test.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.11.2"
+  }
+}
